@@ -1,0 +1,240 @@
+GestorPantallas:
+    VideoInicio:
+    Menu:
+    SeleccionTrivial:
+    Formulario:
+    Trivial:
+    TrivialHistorico:
+    PantallaPreguntas
+
+
+<VideoInicio>:
+    name: "video"
+
+
+<Menu>:
+    name: "menu"
+    FloatLayout:
+
+        Image:
+            source: "assets/images/fondo_menu.png"
+            allow_stretch: True
+            keep_ratio: False
+            size_hint: 1, 1
+            pos_hint: {"x": 0, "y": 0}
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 20
+            padding: 40
+            size_hint: 0.6, 0.6
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+            Label:
+                text: "Bienvenido"
+                #font_size: 40
+                font_size: self.width / 15
+
+            Button:
+                text: "Crear cuenta"
+                #font_size: 30
+                font_size: self.width / 15
+                on_release:
+                    app.root.current = "formulario"
+
+            Button:
+                text: "Jugar"
+                #font_size: 30
+                font_size: self.width / 15
+                on_release:
+                    app.root.current = "seleccion_trivial"
+
+
+<SeleccionTrivial>:
+    name: "seleccion_trivial"
+    FloatLayout:
+
+        Image:
+            source: "assets/images/fondo_trivial.png"
+            allow_stretch: True
+            keep_ratio: False
+            size_hint: 1, 1
+            pos_hint: {"x": 0, "y": 0}
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 15
+            padding: 30
+            size_hint: 0.7, 0.5
+            pos_hint: {"center_x": 0.5, "center_y": 0.55}
+
+            Button:
+                text: "Trivial histórico"
+                font_size: self.width / 20
+                size_hint_y: None
+                height: "60dp"
+                on_release:
+                    app.root.current = "trivial_historico"
+
+            Button:
+                text: "Trivial 2026"
+                font_size: self.width / 20
+                size_hint_y: None
+                height: "60dp"
+                on_release:
+                    app.root.current = "trivial"
+
+        Button:
+            text: "Volver"
+            font_size: self.width / 20
+            size_hint: 0.18, 0.08
+            pos_hint: {"right": 0.98, "y": 0.02}
+            on_release:
+                app.root.current = "menu"
+
+
+<Formulario>:
+    name: "formulario"
+    BoxLayout:
+        orientation: "vertical"
+        spacing: 20
+        padding: 40
+
+        Label:
+            text: "Crear cuenta"
+            font_size: self.width / 20
+
+        TextInput:
+            hint_text: "Nombre"
+
+        TextInput:
+            hint_text: "Correo"
+
+        TextInput:
+            hint_text: "Contraseña"
+            password: True
+
+        Button:
+            text: "Registrar"
+            on_release:
+                app.root.current = "menu"
+
+        Button:
+            text: "Volver"
+            on_release:
+                app.root.current = "menu"
+
+
+<Trivial>:
+    name: "trivial"
+    BoxLayout:
+        orientation: "vertical"
+        padding: 40
+        spacing: 20
+
+        Label:
+            text: "Primera pregunta del trivial"
+            font_size: self.width / 20
+
+        Button:
+            text: "Volver al menú"
+            on_release:
+                app.root.current = "menu"
+
+
+<TrivialHistorico>:
+    name: "trivial_historico"
+
+    FloatLayout:
+
+        Image:
+            source: "assets/images/partido.png"
+            allow_stretch: True
+            keep_ratio: False
+            size_hint: 1, 1
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            id: texto_bienvenida
+            text: "Bienvenido al trivial de todos los mundiales.\nDemuestra todo lo que sabes.\nHay tres niveles de dificultad.\nBuena suerte"
+            font_size: self.width / 20
+            halign: "center"
+            valign: "middle"
+            size_hint: 0.9, 0.3
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+            opacity: 0
+
+        Label:
+            id: selector_niveles
+            text: "Selecciona el nivel"
+            font_size: self.width / 20
+            bold: True
+            pos_hint: {"center_x": 0.5, "top": 0.95}
+            opacity: 0
+
+        BoxLayout:
+            id: botones_niveles
+            orientation: "horizontal"
+            spacing: 20
+            size_hint: 0.8, 0.15
+            pos_hint: {"center_x": 0.5, "center_y": 0.3}
+            opacity: 0
+
+        Button:
+            text: "Fácil"
+            on_release:
+                app.cargar_preguntas(1)   # bloque 1
+                app.root.current = "preguntas"
+
+        Button:
+            text: "Medio"
+            on_release:
+                app.cargar_preguntas(2)   # bloque 2
+                app.root.current = "preguntas"
+
+        Button:
+            text: "Difícil"
+            on_release:
+                app.cargar_preguntas(3)   # bloque 3
+                app.root.current = "preguntas"
+
+
+<PantallaPreguntas>:
+    name: "preguntas"
+
+    BoxLayout:
+        orientation: "vertical"
+        padding: 20
+        spacing: 20
+
+        Label:
+            id: texto_pregunta
+            text: "Aquí va la pregunta"
+            font_size: self.width / 20
+            halign: "center"
+            valign: "middle"
+            size_hint_y: 0.3
+
+        Button:
+            id: boton1
+            text: "Opción 1"
+
+        Button:
+            id: boton2
+            text: "Opción 2"
+
+        Button:
+            id: boton3
+            text: "Opción 3"
+
+        Button:
+            id: boton4
+            text: "Opción 4"
+
+        Button:
+            text: "Volver"
+            size_hint_y: 0.15
+            on_release:
+                app.root.current = "menu"

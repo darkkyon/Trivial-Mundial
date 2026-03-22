@@ -1,0 +1,26 @@
+<Menu>:
+    name: "menu"
+    FloatLayout:
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 20
+            padding: 40
+            size_hint: 0.8, 0.8
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+            Label:
+                text: "Bienvenido"
+                font_size: "40sp"
+
+            Button:
+                text: "Crear cuenta"
+                font_size: "30sp"
+                on_release:
+                    app.root.current = "formulario"
+
+            Button:
+                text: "Jugar"
+                font_size: "30sp"
+                on_release:
+                    app.root.current = "trivial"

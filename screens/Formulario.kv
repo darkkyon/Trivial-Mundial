@@ -1,0 +1,44 @@
+<Formulario>:
+    name: "formulario"
+    FloatLayout:
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 15
+            padding: 30
+            size_hint: 0.8, 0.7
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+            Label:
+                text: "Crear cuenta"
+                font_size: "32sp"
+
+            TextInput:
+                hint_text: "Nombre"
+                size_hint_y: None
+                height: "45dp"
+
+            TextInput:
+                hint_text: "Correo"
+                size_hint_y: None
+                height: "45dp"
+
+            TextInput:
+                hint_text: "Contraseña"
+                password: True
+                size_hint_y: None
+                height: "45dp"
+
+            Button:
+                text: "Registrar"
+                size_hint_y: None
+                height: "50dp"
+                on_release:
+                    app.root.current = "menu"
+
+            Button:
+                text: "Volver"
+                size_hint_y: None
+                height: "50dp"
+                on_release:
+                    app.root.current = "menu"

@@ -1,0 +1,19 @@
+<Trivial>:
+    name: "trivial"
+    FloatLayout
+
+        BoxLayout:
+            orientation: "vertical"
+            spacing: 20
+            spacing: 40
+            size_hint: 0.8, 0.8
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+
+        Label:
+            text: "Primera pregunta del trivial"
+            font_size: 30
+
+        Button:
+            text: "Volver al menú"
+            on_release:
+                app.root.current = "menu"

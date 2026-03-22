@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿En qué país se jugó el primer Mundial (1930)?",
+    "opciones": ["Brasil", "Uruguay", "Italia", "Argentina"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Quién ganó el Mundial de 1930?",
+    "opciones": ["Argentina", "Brasil", "Uruguay", "Italia"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Cada cuántos años se celebra el Mundial?",
+    "opciones": ["2 años", "3 años", "4 años", "5 años"],
+    "respuesta_correcta": "4 años",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué país ganó el Mundial de 1958?",
+    "opciones": ["Alemania", "Brasil", "Francia", "Inglaterra"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Quién fue la gran estrella de Brasil en 1958?",
+    "opciones": ["Ronaldo", "Ronaldinho", "Pelé", "Neymar"],
+    "respuesta_correcta": "Pelé",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué país organizó el Mundial de 1966?",
+    "opciones": ["Francia", "Alemania", "Inglaterra", "Italia"],
+    "respuesta_correcta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Quién ganó el Mundial de 1966?",
+    "opciones": ["Brasil", "Alemania", "Inglaterra", "Argentina"],
+    "respuesta_correcta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cómo se llama el trofeo del Mundial?",
+    "opciones": ["Copa FIFA", "Copa Europa", "Copa Libertadores", "Copa América"],
+    "respuesta_correcta": "Copa FIFA",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué país ganó el Mundial de 1970?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Uruguay"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Dónde se jugó el Mundial de 1970?",
+    "opciones": ["Argentina", "México", "España", "Chile"],
+    "respuesta_correcta": "México",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Qué selección ganó el Mundial de 1974?",
+    "opciones": ["Brasil", "Alemania", "Holanda", "Italia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Dónde se celebró el Mundial de 1974?",
+    "opciones": ["Francia", "Italia", "Alemania", "Bélgica"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Quién ganó el Mundial de 1978?",
+    "opciones": ["Brasil", "Alemania", "Argentina", "Italia"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 14,
+    "pregunta": "¿En qué país fue el Mundial de 1978?",
+    "opciones": ["Chile", "Uruguay", "Argentina", "Perú"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Quién ganó el Mundial de 1982?",
+    "opciones": ["Brasil", "Italia", "Alemania", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Dónde se jugó el Mundial de 1982?",
+    "opciones": ["Portugal", "Francia", "España", "Italia"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Quién ganó el Mundial de 1986?",
+    "opciones": ["Brasil", "Alemania", "Argentina", "Francia"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 18,
+    "pregunta": "¿En qué país fue el Mundial de 1986?",
+    "opciones": ["Colombia", "México", "USA", "Chile"],
+    "respuesta_correcta": "México",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Quién marcó la famosa \"Mano de Dios\"?",
+    "opciones": ["Messi", "Pelé", "Maradona", "Ronaldo"],
+    "respuesta_correcta": "Maradona",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 20,
+    "pregunta": "¿En qué Mundial ocurrió la \"Mano de Dios\"?",
+    "opciones": ["1982", "1990", "1986", "1978"],
+    "respuesta_correcta": "1986",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Quién ganó el Mundial de 1990?",
+    "opciones": ["Argentina", "Alemania", "Italia", "Brasil"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 22,
+    "pregunta": "¿Dónde se celebró el Mundial de 1990?",
+    "opciones": ["España", "Alemania", "Italia", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Quién ganó el Mundial de 1994?",
+    "opciones": ["Italia", "Brasil", "Alemania", "Argentina"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 24,
+    "pregunta": "¿En qué país fue el Mundial de 1994?",
+    "opciones": ["México", "USA", "Canadá", "Japón"],
+    "respuesta_correcta": "USA",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 25,
+    "pregunta": "¿Quién ganó el Mundial de 1998?",
+    "opciones": ["Brasil", "Alemania", "Francia", "Argentina"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Dónde se jugó el Mundial de 1998?",
+    "opciones": ["Italia", "España", "Francia", "Bélgica"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 27,
+    "pregunta": "¿Quién ganó el Mundial de 2002?",
+    "opciones": ["Alemania", "Brasil", "Italia", "Francia"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Qué dos países organizaron el Mundial 2002?",
+    "opciones": ["China y Japón", "Corea y Japón", "Tailandia y Corea", "Japón y Vietnam"],
+    "respuesta_correcta": "Corea y Japón",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Quién ganó el Mundial de 2006?",
+    "opciones": ["Alemania", "Brasil", "Italia", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 30,
+    "pregunta": "¿Dónde se jugó el Mundial de 2006?",
+    "opciones": ["Francia", "Alemania", "Austria", "Suiza"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 31,
+    "pregunta": "¿Quién ganó el Mundial de 2010?",
+    "opciones": ["Alemania", "Brasil", "España", "Holanda"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 32,
+    "pregunta": "¿Dónde se celebró el Mundial de 2010?",
+    "opciones": ["Nigeria", "Sudáfrica", "Egipto", "Marruecos"],
+    "respuesta_correcta": "Sudáfrica",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Quién ganó el Mundial de 2014?",
+    "opciones": ["Argentina", "Alemania", "Brasil", "Francia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Dónde fue el Mundial de 2014?",
+    "opciones": ["Argentina", "Chile", "Brasil", "Colombia"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 35,
+    "pregunta": "¿Quién ganó el Mundial de 2018?",
+    "opciones": ["Croacia", "Alemania", "Francia", "Brasil"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 36,
+    "pregunta": "¿Dónde se jugó el Mundial de 2018?",
+    "opciones": ["Ucrania", "Rusia", "Polonia", "Turquía"],
+    "respuesta_correcta": "Rusia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Quién ganó el Mundial de 2022?",
+    "opciones": ["Francia", "Argentina", "Brasil", "Alemania"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Dónde fue el Mundial de 2022?",
+    "opciones": ["Emiratos", "Qatar", "Arabia", "Kuwait"],
+    "respuesta_correcta": "Qatar",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Qué selección ha ganado más Mundiales?",
+    "opciones": ["Alemania", "Italia", "Brasil", "Argentina"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Cuántos Mundiales ha ganado Brasil?",
+    "opciones": ["3", "4", "5", "6"],
+    "respuesta_correcta": "5",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Quién es conocido como “O Rei”?",
+    "opciones": ["Maradona", "Pelé", "Ronaldo", "Messi"],
+    "respuesta_correcta": "Pelé",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 42,
+    "pregunta": "¿Cuántos Mundiales ganó Pelé?",
+    "opciones": ["1", "2", "3", "4"],
+    "respuesta_correcta": "3",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Qué país ganó el Mundial de 1950?",
+    "opciones": ["Brasil", "Uruguay", "Italia", "Alemania"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Dónde fue el Mundial de 1950?",
+    "opciones": ["Argentina", "Uruguay", "Brasil", "Chile"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Cómo se llamó la final de 1950?",
+    "opciones": ["La tragedia", "El Maracanazo", "La revancha", "El clásico"],
+    "respuesta_correcta": "El Maracanazo",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 46,
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "opciones": ["Hungría", "Alemania", "Italia", "Brasil"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 47,
+    "pregunta": "¿Dónde se jugó el Mundial de 1954?",
+    "opciones": ["Austria", "Suiza", "Alemania", "Francia"],
+    "respuesta_correcta": "Suiza",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 48,
+    "pregunta": "¿Qué país ganó el Mundial de 1934?",
+    "opciones": ["Alemania", "Italia", "Francia", "Uruguay"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 49,
+    "pregunta": "¿Dónde fue el Mundial de 1934?",
+    "opciones": ["Francia", "España", "Italia", "Suiza"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 50,
+    "pregunta": "¿Qué país ganó el Mundial de 1938?",
+    "opciones": ["Brasil", "Hungría", "Italia", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 51,
+    "pregunta": "¿Dónde fue el Mundial de 1938?",
+    "opciones": ["Alemania", "Francia", "Italia", "España"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 52,
+    "pregunta": "¿Qué Mundial se suspendió por la Segunda Guerra Mundial?",
+    "opciones": ["1942 y 1946", "1938", "1950", "1962"],
+    "respuesta_correcta": "1942 y 1946",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 53,
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "opciones": ["Brasil", "Argentina", "Chile", "Uruguay"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 54,
+    "pregunta": "¿Dónde fue el Mundial de 1962?",
+    "opciones": ["Perú", "Chile", "Colombia", "Brasil"],
+    "respuesta_correcta": "Chile",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 55,
+    "pregunta": "¿Qué selección ganó el Mundial de 1958 y 1962?",
+    "opciones": ["Alemania", "Italia", "Brasil", "Francia"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 56,
+    "pregunta": "¿Qué selección ganó el Mundial de 1974 y 1990?",
+    "opciones": ["Italia", "Brasil", "Alemania", "Francia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 57,
+    "pregunta": "¿Qué selección ganó el Mundial de 1966?",
+    "opciones": ["Alemania", "Inglaterra", "Brasil", "Italia"],
+    "respuesta_correcta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 58,
+    "pregunta": "¿En qué continente fue el Mundial 2010?",
+    "opciones": ["Europa", "América", "Asia", "África"],
+    "respuesta_correcta": "África",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 59,
+    "pregunta": "¿Qué Mundial se jugó por primera vez en Asia?",
+    "opciones": ["1998", "2002", "2006", "2010"],
+    "respuesta_correcta": "2002",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 60,
+    "pregunta": "¿Qué selección ganó el Mundial de Corea-Japón?",
+    "opciones": ["Alemania", "Brasil", "Francia", "Italia"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 61,
+    "pregunta": "¿Qué selección ganó el Mundial con Zidane?",
+    "opciones": ["Italia", "Francia", "Brasil", "España"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 62,
+    "pregunta": "¿Qué selección ganó el Mundial con Iniesta?",
+    "opciones": ["Argentina", "Brasil", "España", "Italia"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 63,
+    "pregunta": "¿Qué selección ganó el Mundial con Messi?",
+    "opciones": ["Brasil", "Argentina", "Francia", "España"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 64,
+    "pregunta": "¿Qué selección ganó el Mundial en Sudáfrica?",
+    "opciones": ["Alemania", "España", "Holanda", "Brasil"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 65,
+    "pregunta": "¿Qué selección ganó el Mundial en Rusia?",
+    "opciones": ["Francia", "Croacia", "Alemania", "Brasil"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 66,
+    "pregunta": "¿Qué selección ganó el Mundial en Brasil 2014?",
+    "opciones": ["Argentina", "Alemania", "Brasil", "Francia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 67,
+    "pregunta": "¿Qué país ganó el Mundial de 1998?",
+    "opciones": ["Italia", "Francia", "Brasil", "Alemania"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 68,
+    "pregunta": "¿Qué selección ganó el Mundial por penales en 1994?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Argentina"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 69,
+    "pregunta": "¿Qué jugador fue capitán de Argentina en 1986?",
+    "opciones": ["Kempes", "Passarella", "Maradona", "Batistuta"],
+    "respuesta_correcta": "Maradona",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 70,
+    "pregunta": "¿Qué estadio fue famoso en el Maracanazo?",
+    "opciones": ["Azteca", "Maracaná", "Wembley", "San Siro"],
+    "respuesta_correcta": "Maracaná",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 71,
+    "pregunta": "¿Qué país organizó el Mundial 1958?",
+    "opciones": ["Noruega", "Suecia", "Finlandia", "Dinamarca"],
+    "respuesta_correcta": "Suecia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 72,
+    "pregunta": "¿Qué país organizó el Mundial 1970?",
+    "opciones": ["Argentina", "México", "Brasil", "Perú"],
+    "respuesta_correcta": "México",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 73,
+    "pregunta": "¿Qué país organizó el Mundial 1982?",
+    "opciones": ["Italia", "Francia", "España", "Alemania"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 74,
+    "pregunta": "¿Qué país organizó el Mundial 1986?",
+    "opciones": ["Colombia", "México", "Chile", "Perú"],
+    "respuesta_correcta": "México",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 75,
+    "pregunta": "¿Qué país organizó el Mundial 1998?",
+    "opciones": ["Bélgica", "Francia", "Holanda", "Italia"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 76,
+    "pregunta": "¿Qué país organizó el Mundial 2014?",
+    "opciones": ["Argentina", "Brasil", "Chile", "Perú"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 77,
+    "pregunta": "¿Qué país organizó el Mundial 2018?",
+    "opciones": ["Ucrania", "Rusia", "Polonia", "Hungría"],
+    "respuesta_correcta": "Rusia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 78,
+    "pregunta": "¿Qué país organizó el Mundial 2022?",
+    "opciones": ["Arabia", "Qatar", "Irán", "Kuwait"],
+    "respuesta_correcta": "Qatar",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 79,
+    "pregunta": "¿Quién ganó el primer Mundial?",
+    "opciones": ["Argentina", "Brasil", "Uruguay", "Italia"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 80,
+    "pregunta": "¿Qué selección ganó el Mundial de 1978?",
+    "opciones": ["Alemania", "Brasil", "Argentina", "Italia"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Qué selección ganó el Mundial de 1982?",
+    "opciones": ["Alemania", "Italia", "Brasil", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 82,
+    "pregunta": "¿Qué selección ganó el Mundial de 1990?",
+    "opciones": ["Argentina", "Alemania", "Brasil", "Italia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Qué selección ganó el Mundial de 2006?",
+    "opciones": ["Francia", "Italia", "Alemania", "Brasil"],
+    "respuesta_correctta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 84,
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "opciones": ["Holanda", "Alemania", "España", "Brasil"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+    "opciones": ["Croacia", "Francia", "Alemania", "Brasil"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 86,
+    "pregunta": "¿Qué selección ganó el Mundial de 2022?",
+    "opciones": ["Francia", "Argentina", "Brasil", "Alemania"],
+    "respuesta_correctta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 87,
+    "pregunta": "¿Qué selección ganó el Mundial de 1950?",
+    "opciones": ["Brasil", "Uruguay", "Italia", "Alemania"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 88,
+    "pregunta": "¿Qué selección ganó el Mundial de 1934?",
+    "opciones": ["Alemania", "Italia", "Francia", "Brasil"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 89,
+    "pregunta": "¿Qué selección ganó el Mundial de 1938?",
+    "opciones": ["Hungría", "Brasil", "Italia", "Francia"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 90,
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "opciones": ["Hungría", "Alemania", "Italia", "Brasil"],
+    "respuesta_correctta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 91,
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "opciones": ["Chile", "Brasil", "Uruguay", "Argentina"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 92,
+    "pregunta": "¿Qué selección ganó el Mundial de 1966?",
+    "opciones": ["Alemania", "Inglaterra", "Brasil", "Francia"],
+    "respuesta_correctta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 93,
+    "pregunta": "¿Qué selección ganó el Mundial de 1974?",
+    "opciones": ["Brasil", "Alemania", "Italia", "Holanda"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 94,
+    "pregunta": "¿Qué selección ganó el Mundial de 1994?",
+    "opciones": ["Italia", "Brasil", "Alemania", "Argentina"],
+    "respuesta_correctta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 95,
+    "pregunta": "¿Qué selección ganó el Mundial de 1998?",
+    "opciones": ["Brasil", "Francia", "Alemania", "Argentina"],
+    "respuesta_correctta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 96,
+    "pregunta": "¿Qué selección ganó el Mundial de 2002?",
+    "opciones": ["Alemania", "Brasil", "Italia", "Francia"],
+    "respuesta_correctta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 97,
+    "pregunta": "¿Qué selección ganó el Mundial de 2014?",
+    "opciones": ["Argentina", "Alemania", "Brasil", "Francia"],
+    "respuesta_correctta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 98,
+    "pregunta": "¿Qué selección ganó el Mundial de 2010?",
+    "opciones": ["Alemania", "España", "Italia", "Brasil"],
+    "respuesta_correctta": "España",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Qué selección ganó el Mundial de 1958?",
+    "opciones": ["Francia", "Brasil", "Alemania", "Italia"],
+    "respuesta_correctta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  },
+  {
+    "id": 100,
+    "pregunta": "¿Qué selección ganó el Mundial de 1970?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Uruguay"],
+    "respuesta_correctta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "fácil"
+  }
+]

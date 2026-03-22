@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1950 contra Uruguay?",
+    "opciones": ["Italia", "Brasil", "Suecia", "España"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿En qué estadio ocurrió el Maracanazo?",
+    "opciones": ["Azteca", "Maracaná", "Monumental", "Wembley"],
+    "respuesta_correcta": "Maracaná",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1958?",
+    "opciones": ["Pelé", "Just Fontaine", "Garrincha", "Kopa"],
+    "respuesta_correcta": "Just Fontaine",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1966?",
+    "opciones": ["Alemania", "Portugal", "Argentina", "Brasil"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Quién ganó el Balón de Oro del Mundial 1986?",
+    "opciones": ["Platini", "Maradona", "Zico", "Careca"],
+    "respuesta_correcta": "Maradona",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué selección fue subcampeona en 1978?",
+    "opciones": ["Holanda", "Brasil", "Italia", "Alemania"],
+    "respuesta_correcta": "Holanda",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué país organizó dos Mundiales (1970 y 1986)?",
+    "opciones": ["Brasil", "México", "Italia", "Alemania"],
+    "respuesta_correcta": "México",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 2002?",
+    "opciones": ["Rivaldo", "Klose", "Ronaldo", "Ronaldinho"],
+    "respuesta_correcta": "Ronaldo",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué selección eliminó a Brasil en 1982?",
+    "opciones": ["Francia", "Italia", "Alemania", "Argentina"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Qué país perdió la final del Mundial 2014?",
+    "opciones": ["Brasil", "Argentina", "Francia", "Portugal"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 11,
+    "pregunta": "¿En qué ciudad se jugó la final del Mundial 2010?",
+    "opciones": ["Pretoria", "Johannesburgo", "Durban", "Ciudad del Cabo"],
+    "respuesta_correcta": "Johannesburgo",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Quién marcó el gol de la final del Mundial 2010?",
+    "opciones": ["Xavi", "Iniesta", "Villa", "Torres"],
+    "respuesta_correcta": "Iniesta",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Qué selección fue tercera en el Mundial 1998?",
+    "opciones": ["Croacia", "Holanda", "Brasil", "Italia"],
+    "respuesta_correcta": "Croacia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Quién fue el capitán de Francia en 1998?",
+    "opciones": ["Thierry Henry", "Zidane", "Marcel Desailly", "Patrick Vieira"],
+    "respuesta_correcta": "Marcel Desailly",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Qué selección ganó el Mundial sin perder ningún partido en 2010?",
+    "opciones": ["Alemania", "España", "Brasil", "Holanda"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Qué país organizó el Mundial de 1954?",
+    "opciones": ["Austria", "Suiza", "Alemania", "Francia"],
+    "respuesta_correcta": "Suiza",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Qué selección llegó a la final del Mundial 1974 contra Alemania?",
+    "opciones": ["Brasil", "Italia", "Holanda", "Francia"],
+    "respuesta_correcta": "Holanda",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 2014?",
+    "opciones": ["Lionel Messi", "Thomas Müller", "James Rodríguez", "Neymar"],
+    "respuesta_correcta": "James Rodríguez",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Qué selección perdió la final del Mundial 2006?",
+    "opciones": ["Alemania", "Francia", "Portugal", "Brasil"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Quién marcó el último penal ganador en 2006?",
+    "opciones": ["Del Piero", "Grosso", "Pirlo", "Totti"],
+    "respuesta_correcta": "Grosso",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 21,
+    "pregunta": "¿Qué selección fue campeona invicta en 1970?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Uruguay"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 22,
+    "pregunta": "¿En qué ciudad se jugó la final del Mundial 1986?",
+    "opciones": ["Monterrey", "Guadalajara", "Ciudad de México", "Puebla"],
+    "respuesta_correcta": "Ciudad de México",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 23,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1990?",
+    "opciones": ["Brasil", "Argentina", "Italia", "Francia"],
+    "respuesta_correcta": "Argentina",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 24,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1994?",
+    "opciones": ["Romário", "Hristo Stoichkov", "Bebeto", "Roberto Baggio"],
+    "respuesta_correcta": "Hristo Stoichkov",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 25,
+    "pregunta": "¿Qué país organizó el Mundial de 1938?",
+    "opciones": ["Italia", "Francia", "España", "Suiza"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 26,
+    "pregunta": "¿Qué selección ganó el Mundial 1954 en la final contra Hungría?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Uruguay"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 27,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1978?",
+    "opciones": ["Mario Kempes", "Maradona", "Karl-Heinz Rummenigge", "Zico"],
+    "respuesta_correcta": "Mario Kempes",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 28,
+    "pregunta": "¿Qué selección quedó tercera en el Mundial 2014?",
+    "opciones": ["Brasil", "Holanda", "Colombia", "Alemania"],
+    "respuesta_correcta": "Holanda",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 29,
+    "pregunta": "¿Qué selección fue subcampeona en 2002?",
+    "opciones": ["Brasil", "Alemania", "Turquía", "Corea del Sur"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 30,
+    "pregunta": "¿En qué país se jugó la final del Mundial 2002?",
+    "opciones": ["Japón", "Corea del Sur", "China", "Tailandia"],
+    "respuesta_correcta": "Japón",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 31,
+    "pregunta": "¿Qué jugador falló el penal decisivo en 1994?",
+    "opciones": ["Maldini", "Roberto Baggio", "Romário", "Bebeto"],
+    "respuesta_correcta": "Roberto Baggio",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 32,
+    "pregunta": "¿Qué selección ganó la Euro y el Mundial consecutivamente (2008–2010)?",
+    "opciones": ["Francia", "Alemania", "España", "Italia"],
+    "respuesta_correcta": "España",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 33,
+    "pregunta": "¿Qué país fue sede del Mundial 1962?",
+    "opciones": ["Perú", "Chile", "Brasil", "Colombia"],
+    "respuesta_correcta": "Chile",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 34,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1998?",
+    "opciones": ["Ronaldo", "Davor Šuker", "Thierry Henry", "Zidane"],
+    "respuesta_correcta": "Davor Šuker",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 35,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1970?",
+    "opciones": ["Alemania", "Italia", "Brasil", "Uruguay"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 36,
+    "pregunta": "¿Quién fue el capitán de Argentina en 1978?",
+    "opciones": ["Maradona", "Mario Kempes", "Daniel Passarella", "Ubaldo Fillol"],
+    "respuesta_correcta": "Daniel Passarella",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 37,
+    "pregunta": "¿Qué selección fue cuarta en 2018?",
+    "opciones": ["Inglaterra", "Bélgica", "Francia", "Croacia"],
+    "respuesta_correcta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 38,
+    "pregunta": "¿Quién ganó el Balón de Oro del Mundial 2014?",
+    "opciones": ["Manuel Neuer", "Lionel Messi", "Thomas Müller", "Arjen Robben"],
+    "respuesta_correcta": "Lionel Messi",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 39,
+    "pregunta": "¿Qué selección eliminó a España en 2014?",
+    "opciones": ["Chile", "Holanda", "Brasil", "México"],
+    "respuesta_correcta": "Chile",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 40,
+    "pregunta": "¿Quién fue el máximo goleador histórico hasta 2002?",
+    "opciones": ["Pelé", "Ronaldo (Nazário)", "Miroslav Klose", "Gerd Müller"],
+    "respuesta_correcta": "Ronaldo (Nazário)",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 41,
+    "pregunta": "¿Qué selección quedó tercera en 1990?",
+    "opciones": ["Italia", "Inglaterra", "Alemania", "Brasil"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 42,
+    "pregunta": "¿En qué país se jugó el Mundial 1934?",
+    "opciones": ["Francia", "Italia", "Alemania", "Suiza"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 43,
+    "pregunta": "¿Qué selección fue subcampeona en 1958?",
+    "opciones": ["Suecia", "Francia", "Brasil", "Alemania"],
+    "respuesta_correcta": "Suecia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 44,
+    "pregunta": "¿Quién marcó el gol del siglo en 1986?",
+    "opciones": ["Pelé", "Maradona", "Platini", "Gary Lineker"],
+    "respuesta_correcta": "Maradona",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Qué selección quedó tercera en 2006?",
+    "opciones": ["Alemania", "Portugal", "Italia", "Francia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 46,
+    "pregunta": "¿Qué selección ganó el Mundial con Beckenbauer como capitán?",
+    "opciones": ["Italia", "Alemania", "Brasil", "Holanda"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 47,
+    "pregunta": "¿En qué ciudad fue la final del Mundial 1958?",
+    "opciones": ["Estocolmo", "Gotemburgo", "Malmö", "Oslo"],
+    "respuesta_correcta": "Estocolmo",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 48,
+    "pregunta": "¿Qué selección quedó tercera en 1954?",
+    "opciones": ["Austria", "Uruguay", "Francia", "Italia"],
+    "respuesta_correcta": "Austria",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 49,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1966?",
+    "opciones": ["Eusébio", "Pelé", "Bobby Charlton", "Müller"],
+    "respuesta_correcta": "Eusébio",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 50,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1982?",
+    "opciones": ["Francia", "Alemania", "Brasil", "Polonia"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 51,
+    "pregunta": "¿Qué selección fue subcampeona en 2018?",
+    "opciones": ["Bélgica", "Croacia", "Inglaterra", "Portugal"],
+    "respuesta_correcta": "Croacia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 52,
+    "pregunta": "¿Qué selección ganó el Mundial 1938?",
+    "opciones": ["Francia", "Hungría", "Italia", "Brasil"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 53,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1974?",
+    "opciones": ["Johan Cruyff", "Gerd Müller", "Franz Beckenbauer", "Rob Rensenbrink"],
+    "respuesta_correcta": "Gerd Müller",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 54,
+    "pregunta": "¿Qué selección quedó tercera en 1974?",
+    "opciones": ["Polonia", "Brasil", "Italia", "Argentina"],
+    "respuesta_correcta": "Polonia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 55,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 2010?",
+    "opciones": ["David Villa", "Lionel Messi", "Thomas Müller", "Diego Forlán"],
+    "respuesta_correcta": "David Villa",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 56,
+    "pregunta": "¿Qué selección quedó cuarta en 1998?",
+    "opciones": ["Holanda", "Croacia", "Brasil", "Holanda"],
+    "respuesta_correcta": "Holanda",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 57,
+    "pregunta": "¿Qué selección eliminó a Argentina en 2018?",
+    "opciones": ["Francia", "Croacia", "Bélgica", "Brasil"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 58,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1930?",
+    "opciones": ["Guillermo Stábile", "Andrade", "Scarone", "Nasazzi"],
+    "respuesta_correcta": "Guillermo Stábile",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 59,
+    "pregunta": "¿Qué selección quedó tercera en 1930?",
+    "opciones": ["Yugoslavia", "Chile", "Estados Unidos", "Francia"],
+    "respuesta_correcta": "Yugoslavia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 60,
+    "pregunta": "¿Qué selección ganó el Mundial 1934 y 1938?",
+    "opciones": ["Alemania", "Italia", "Francia", "Brasil"],
+    "respuesta_correcta": "Italia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 61,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1950?",
+    "opciones": ["Zizinho", "Ademir", "Ghiggia", "Obdulio Varela"],
+    "respuesta_correcta": "Ademir",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 62,
+    "pregunta": "¿Qué selección quedó cuarta en 2014?",
+    "opciones": ["Brasil", "Holanda", "Colombia", "Chile"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 63,
+    "pregunta": "¿Qué selección quedó tercera en 2010?",
+    "opciones": ["Uruguay", "Alemania", "España", "Holanda"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 64,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1982?",
+    "opciones": ["Paolo Rossi", "Platini", "Maradona", "Zico"],
+    "respuesta_correcta": "Paolo Rossi",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 65,
+    "pregunta": "¿Qué selección quedó cuarta en 2002?",
+    "opciones": ["Corea del Sur", "Turquía", "Alemania", "Brasil"],
+    "respuesta_correcta": "Corea del Sur",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 66,
+    "pregunta": "¿Qué selección quedó tercera en 2002?",
+    "opciones": ["Turquía", "Corea del Sur", "España", "Italia"],
+    "respuesta_correcta": "Turquía",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 67,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1986?",
+    "opciones": ["Diego Maradona", "Gary Lineker", "Careca", "Butragueño"],
+    "respuesta_correcta": "Gary Lineker",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 68,
+    "pregunta": "¿Qué selección quedó cuarta en 2006?",
+    "opciones": ["Alemania", "Portugal", "Portugal", "Francia"],
+    "respuesta_correcta": "Portugal",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 69,
+    "pregunta": "¿Qué selección perdió la final de 1954?",
+    "opciones": ["Alemania", "Hungría", "Italia", "Brasil"],
+    "respuesta_correcta": "Hungría",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 70,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1990?",
+    "opciones": ["Salvatore Schillaci", "Jürgen Klinsmann", "Diego Maradona", "Roberto Baggio"],
+    "respuesta_correcta": "Salvatore Schillaci",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 71,
+    "pregunta": "¿Qué selección quedó tercera en 1994?",
+    "opciones": ["Suecia", "Bulgaria", "Brasil", "Alemania"],
+    "respuesta_correcta": "Suecia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 72,
+    "pregunta": "¿Qué selección quedó cuarta en 1994?",
+    "opciones": ["Bulgaria", "Suecia", "Italia", "España"],
+    "respuesta_correcta": "Bulgaria",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 73,
+    "pregunta": "¿Qué selección quedó tercera en 2018?",
+    "opciones": ["Bélgica", "Inglaterra", "Francia", "Croacia"],
+    "respuesta_correcta": "Bélgica",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 74,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 2018?",
+    "opciones": ["Kylian Mbappé", "Harry Kane", "Cristiano Ronaldo", "Antoine Griezmann"],
+    "respuesta_correcta": "Harry Kane",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 75,
+    "pregunta": "¿Qué selección quedó cuarta en 2018?",
+    "opciones": ["Bélgica", "Inglaterra", "Croacia", "Rusia"],
+    "respuesta_correcta": "Inglaterra",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 76,
+    "pregunta": "¿Qué selección perdió la final del Mundial 1958?",
+    "opciones": ["Francia", "Suecia", "Alemania", "Brasil"],
+    "respuesta_correcta": "Suecia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 77,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1962?",
+    "opciones": ["Garrincha", "Didi", "Vavá", "Sánchez y Garrincha (empate)"],
+    "respuesta_correcta": "Sánchez y Garrincha (empate)",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 78,
+    "pregunta": "¿Qué selección quedó tercera en 1962?",
+    "opciones": ["Chile", "Yugoslavia", "Brasil", "URSS"],
+    "respuesta_correcta": "Chile",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 79,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1970?",
+    "opciones": ["Pelé", "Gerd Müller", "Jairzinho", "Tostão"],
+    "respuesta_correcta": "Gerd Müller",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 80,
+    "pregunta": "¿Qué selección quedó tercera en 1970?",
+    "opciones": ["Alemania", "Italia", "Uruguay", "Brasil"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 81,
+    "pregunta": "¿Qué selección quedó cuarta en 1970?",
+    "opciones": ["Italia", "Uruguay", "Perú", "Suecia"],
+    "respuesta_correcta": "Uruguay",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 82,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1974?",
+    "opciones": ["Johan Cruyff", "Gerd Müller", "Johan Neeskens", "Rep"],
+    "respuesta_correcta": "Gerd Müller",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 83,
+    "pregunta": "¿Qué selección quedó cuarta en 1974?",
+    "opciones": ["Brasil", "Alemania", "Holanda", "Brasil"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 84,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1978?",
+    "opciones": ["Mario Kempes", "Zico", "Karl-Heinz Rummenigge", "Paolo Rossi"],
+    "respuesta_correcta": "Mario Kempes",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 85,
+    "pregunta": "¿Qué selección quedó cuarta en 1978?",
+    "opciones": ["Brasil", "Italia", "Brasil", "Holanda"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 86,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 2006?",
+    "opciones": ["Miroslav Klose", "Ronaldo", "Thierry Henry", "Wayne Rooney"],
+    "respuesta_correcta": "Miroslav Klose",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 87,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1998?",
+    "opciones": ["Ronaldo", "Davor Šuker", "Gabriel Batistuta", "Michael Owen"],
+    "respuesta_correcta": "Davor Šuker",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 88,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1994?",
+    "opciones": ["Romário", "Hristo Stoichkov", "Roberto Baggio", "Bebeto"],
+    "respuesta_correcta": "Hristo Stoichkov",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 89,
+    "pregunta": "¿Qué selección quedó cuarta en 1986?",
+    "opciones": ["Francia", "Bélgica", "Brasil", "Alemania"],
+    "respuesta_correcta": "Bélgica",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 90,
+    "pregunta": "¿Qué selección quedó tercera en 1986?",
+    "opciones": ["Francia", "Bélgica", "Alemania", "España"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 91,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1954?",
+    "opciones": ["Ferenc Puskás", "Sándor Kocsis", "Ralph Rahn", "Max Morlock"],
+    "respuesta_correcta": "Sándor Kocsis",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 92,
+    "pregunta": "¿Qué selección quedó cuarta en 1954?",
+    "opciones": ["Uruguay", "Austria", "Austria", "Francia"],
+    "respuesta_correcta": "Austria",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 93,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1934?",
+    "opciones": ["Meazza", "Schiavio", "Oldřich Nejedlý", "Piola"],
+    "respuesta_correcta": "Oldřich Nejedlý",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 94,
+    "pregunta": "¿Qué selección quedó tercera en 1934?",
+    "opciones": ["Alemania", "Checoslovaquia", "Alemania", "España"],
+    "respuesta_correcta": "Alemania",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 95,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1938?",
+    "opciones": ["Meazza", "Leônidas", "Piola", "Sarosi"],
+    "respuesta_correcta": "Leônidas",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 96,
+    "pregunta": "¿Qué selección quedó tercera en 1938?",
+    "opciones": ["Brasil", "Suecia", "Italia", "Hungría"],
+    "respuesta_correcta": "Brasil",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 97,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1958?",
+    "opciones": ["Pelé", "Just Fontaine", "Garrincha", "Vavá"],
+    "respuesta_correcta": "Just Fontaine",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 98,
+    "pregunta": "¿Qué selección quedó cuarta en 1958?",
+    "opciones": ["Francia", "Alemania", "Suecia", "Francia"],
+    "respuesta_correcta": "Francia",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Quién fue el máximo goleador del Mundial 1966?",
+    "opciones": ["Pelé", "Eusébio", "Bobby Charlton", "Müller"],
+    "respuesta_correcta": "Eusébio",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  },
+  {
+    "id": 100,
+    "pregunta": "¿Qué selección quedó cuarta en 1966?",
+    "opciones": ["URSS", "Portugal", "URSS", "Alemania"],
+    "respuesta_correcta": "URSS",
+    "categoria": "mundiales",
+    "dificultad": "media"
+  }
+]
